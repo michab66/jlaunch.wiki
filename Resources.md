@@ -1,4 +1,4 @@
-Keep links to the main sources of information that was used to implement the software.
+Keep links to the main sources of information that were used to implement the software.
 
 * [JNI information](https://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/intro.html)
 * [Dynamic resource replacement on Windows](https://docs.microsoft.com/en-us/windows/win32/menurc/adding-deleting-and-replacing-resources)
