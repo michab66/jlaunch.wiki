@@ -1,3 +1,3 @@
-WriteLauncher targetFilename
-MakeLauncher targetFile, iconFile, moduleName, startClass
-WriteImageSet imageFilename
+* WriteLauncher targetFilename
+* MakeLauncher targetFile, iconFile, moduleName, startClass
+* WriteImageSet imageFilename
