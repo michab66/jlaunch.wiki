@@ -6,6 +6,7 @@ Keep links to the main sources of information that were used to implement the so
 
 ### Old new thing information
 A Microsoft Blog by Raymond Chen.  Extremely helpful information.
+* [The format of string resources](https://devblogs.microsoft.com/oldnewthing/20040130-00/?p=40813)
 * [The format of icon resources](https://devblogs.microsoft.com/oldnewthing/20120720-00/?p=7083)
 * [Part 1--Monochrome beginnings](https://devblogs.microsoft.com/oldnewthing/20101018-00/?p=12513)
 * [Part 2 - Now in color](https://devblogs.microsoft.com/oldnewthing/20101019-00/?p=12503)
