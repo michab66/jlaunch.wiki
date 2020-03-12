@@ -1,8 +1,10 @@
 Keep links to the main sources of information that were used to implement the software.
 
+### Overall
 * [JNI information](https://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/intro.html)
 * [Dynamic resource replacement on Windows](https://docs.microsoft.com/en-us/windows/win32/menurc/adding-deleting-and-replacing-resources)
 * [Resource Editor](http://melander.dk/reseditor)
+* [On string resources in VB](https://binaryworld.net/Main/CodeDetail.aspx?CodeId=3778)
 
 ### Old new thing information
 A Microsoft Blog by Raymond Chen.  Extremely helpful information.
