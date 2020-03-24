@@ -1,4 +1,4 @@
-This describes the project's conventions.
+Project conventions.
 
 # Versioning
 
