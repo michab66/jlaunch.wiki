@@ -1,4 +1,4 @@
-This describes the project's branch conventions.
+This describes the project's conventions.
 
 # Branch: master
 
@@ -6,6 +6,5 @@ The master branch contains the latest and greatest released version of th produc
 
 # Branch develop
 
-# Branch feature/xxx
+Feature development happens here.  Gets merged into master as soon as a new release is created.
 
-# Branch xsimplex
