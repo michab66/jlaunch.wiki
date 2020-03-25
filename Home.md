@@ -6,4 +6,3 @@ The jlaunch project offers a simple command line executable `jlgen`.  Invoking `
 
 `jlgen` is a Windows executable, its latest release is can be downloaded under [project releases](https://github.com/michab66/jlaunch/releases).  The software consists of a single, self-contained executable, no installation is required.
 
-Invoking `jlgen` without any parameters on the command line prints the list of supported commands.
